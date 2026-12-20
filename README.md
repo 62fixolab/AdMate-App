@@ -10,7 +10,7 @@ Manage and boost your advertising revenue in real time, with multiple accounts s
 
 <p align="center">
   <a href="https://apps.apple.com/us/app/admate-app/id6705137320"><img height="52" src="assets/app-store-badge.svg" alt="Download on the App Store"></a>
-  <a href="https://admate.dev"><img height="52" src="assets/google-play-badge.svg" alt="Get it on Google Play"></a>
+  <a href="https://play.google.com/store/apps/details?id=com.fixolab.admate"><img height="52" src="assets/google-play-badge.svg" alt="Get it on Google Play"></a>
 </p>
 
 <p align="center"><a href="https://admate.dev">admate.dev</a></p>
@@ -38,7 +38,7 @@ Choose your accent color and personalize your dashboard to suit your style.
 All components support both light and dark color modes.
 
 #### Responsive
-Adaptable components that look amazing on **iOS, iPadOS, macOS and watchOS**.
+Adaptable components that look amazing on **iOS, iPadOS, macOS and watchOS**, and on **Android phones and tablets**.
 
 ---
 
@@ -85,14 +85,15 @@ The [`Press Pack`](Press%20Pack) folder contains official images in **20 languag
 | [`home/<lang>/`](Press%20Pack/home) | `phone-angle.png` and `three-phones.png` renders |
 | [`opengraphs/<lang>/`](Press%20Pack/opengraphs) | Social sharing images for the main pages of the website |
 | [`app-store/<lang>/`](Press%20Pack/app-store) | App Store images: `iphone/` (10, iPhone 6.7"), `ipad/` (10, iPad 12.9") and `watch/` (7, Apple Watch Ultra) |
+| [`google-play/<lang>/`](Press%20Pack/google-play) | 8 Google Play images |
 
-Download everything from the [latest release](https://github.com/62fixolab/AdMate-App/releases/latest).
+Download everything as a [ZIP file](https://github.com/62fixolab/AdMate-App/archive/refs/heads/main.zip).
 
 ---
 
 ## AdMate – Platforms
 
-**Available for [iOS, iPadOS, macOS and watchOS](https://apps.apple.com/us/app/admate-app/id6705137320)**
+**Available for [iOS, iPadOS, macOS and watchOS](https://apps.apple.com/us/app/admate-app/id6705137320)** and **[Android](https://play.google.com/store/apps/details?id=com.fixolab.admate)**
 
 **Learn more at [admate.dev](https://admate.dev)**
 
