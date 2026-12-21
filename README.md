@@ -1,6 +1,6 @@
 <p align="center">
   <a href="https://admate.dev">
-    <img width="256" height="256" src="https://admate.dev/favicon.ico" alt="AdMate App Icon">
+    <img width="256" height="256" src="assets/app-icon.png" alt="AdMate App Icon">
   </a>
 </p>
 
